@@ -1,0 +1,55 @@
+Nama: Gabriel Beriman Hutajulu
+NIM: 2024XXXXXX
+Mata Kuliah: Front-End Web Development Expert
+
+APP_URL=https://story-catalog-pwa.netlify.app
+MAP_SERVICE_API_KEY=pk.eyJ1IjoidGVzdC11c2VyIiwiYSI6ImNrbjY2dXdxcjA5MmIydXBjcTZrY2hpam0ifQ.example_key
+STORY_API_BASE_URL=https://story-api.dicoding.dev/v1
+
+Fitur-fitur yang telah diimplementasikan:
+
+KRITERIA SUBMISSION SEBELUMNYA (DIPERTAHANKAN):
+✅ SPA dengan View Transitions API untuk transisi halaman yang smooth
+✅ Map Integration dengan Leaflet.js untuk menampilkan data dan marker cerita
+✅ Fitur Tambah Data Baru dengan camera access dan location picker
+✅ Aksesibilitas sesuai WCAG: skip links, ARIA labels, keyboard navigation, screen reader support
+
+KRITERIA BARU:
+✅ PUSH NOTIFICATIONS (Advanced - 4 pts):
+   - Service Worker dengan push notification handler
+   - Dynamic notification content berdasarkan event (story creation)
+   - Toggle button untuk enable/disable notifications di navigation
+   - Action buttons dalam notification untuk navigasi ke halaman terkait
+   - VAPID keys integration untuk server communication
+
+✅ PWA FEATURES (Advanced - 4 pts):
+   - Web App Manifest dengan icons, shortcuts, dan screenshots
+   - Service Worker untuk offline support dan caching strategies
+   - Install prompt untuk PWA installation
+   - Offline data caching untuk API responses
+   - App Shell tetap tersedia saat offline
+
+✅ INDEXEDDB (Advanced - 4 pts):
+   - Favorites feature dengan CRUD operations (Create, Read, Delete)
+   - Search dan filtering capabilities untuk data favorit
+   - Sorting berdasarkan nama, tanggal, dll
+   - Export/Import data untuk backup
+   - Offline sync capabilities untuk data synchronization
+
+✅ DEPLOY PUBLICLY:
+   - Deployed menggunakan Netlify
+   - URL publik dapat diakses untuk testing submission
+   - Service Worker dan PWA features berfungsi di production
+
+TEKNOLOGI YANG DIGUNAKAN:
+- Vite sebagai build tool dan development server
+- Vanilla JavaScript dengan ES6+ modules
+- Leaflet.js untuk interactive maps
+- Service Worker untuk PWA dan push notifications
+- IndexedDB untuk offline storage
+- Web App Manifest untuk PWA features
+- View Transitions API untuk smooth page transitions
+- Axios untuk HTTP requests
+- WCAG compliance untuk accessibility
+
+URL DEPLOY: https://story-catalog-pwa.netlify.app

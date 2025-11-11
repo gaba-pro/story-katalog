@@ -1,0 +1,23 @@
+<!-- Simple PNG Generator for Icons -->
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="512" height="512" fill="#2563eb"/>
+  
+  <!-- Book/Story Icon -->
+  <rect x="128" y="128" width="256" height="320" fill="#ffffff" rx="8"/>
+  <rect x="138" y="138" width="236" height="300" fill="#f3f4f6" rx="4"/>
+  
+  <!-- Text Lines -->
+  <rect x="158" y="178" width="196" height="4" fill="#6b7280" rx="2"/>
+  <rect x="158" y="208" width="196" height="4" fill="#6b7280" rx="2"/>
+  <rect x="158" y="238" width="196" height="4" fill="#6b7280" rx="2"/>
+  <rect x="158" y="268" width="196" height="4" fill="#6b7280" rx="2"/>
+  <rect x="158" y="298" width="196" height="4" fill="#6b7280" rx="2"/>
+  <rect x="158" y="328" width="196" height="4" fill="#6b7280" rx="2"/>
+  <rect x="158" y="358" width="150" height="4" fill="#6b7280" rx="2"/>
+  
+  <!-- Location Pin -->
+  <circle cx="384" cy="192" r="48" fill="#ef4444"/>
+  <rect x="376" y="240" width="16" height="32" fill="#ef4444"/>
+  <circle cx="384" cy="192" r="24" fill="#ffffff"/>
+</svg>

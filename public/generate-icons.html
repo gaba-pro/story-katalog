@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Generate PWA Icons</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; }
+        canvas { border: 1px solid #ccc; margin: 10px; }
+        .download-section { margin: 20px 0; }
+        .btn { padding: 10px 20px; margin: 5px; background: #2563eb; color: white; border: none; cursor: pointer; border-radius: 4px; }
+    </style>
+</head>
+<body>
+    <h2>PWA Icon Generator</h2>
+    <canvas id="iconCanvas" width="512" height="512"></canvas>
+    
+    <div class="download-section">
+        <h3>Download Icons:</h3>
+        <div id="downloadButtons"></div>
+    </div>
+    
+    <script>
+        const canvas = document.getElementById('iconCanvas');
+        const ctx = canvas.getContext('2d');
+        
+        // Clear canvas with background
+        ctx.fillStyle = '#2563eb';
+        ctx.fillRect(0, 0, 512, 512);
+        
+        // Draw book/story icon
+        ctx.fillStyle = '#ffffff';
+        ctx.fillRect(128, 128, 256, 320);
+        ctx.fillStyle = '#f3f4f6';
+        ctx.fillRect(138, 138, 236, 300);
+        
+        // Draw lines for text
+        for(let i = 0; i < 8; i++) {
+            ctx.fillStyle = '#6b7280';
+            ctx.fillRect(158, 178 + (i * 30), 196, 4);
+        }
+        
+        // Draw location pin overlay
+        ctx.fillStyle = '#ef4444';
+        ctx.beginPath();
+        ctx.arc(384, 192, 48, 0, 2 * Math.PI);
+        ctx.fill();
+        ctx.fillRect(384-8, 240, 16, 32);
+        ctx.fillStyle = '#ffffff';
+        ctx.beginPath();
+        ctx.arc(384, 192, 24, 0, 2 * Math.PI);
+        ctx.fill();
+        
+        // Function to download icon
+        function downloadIcon(size) {
+            const tempCanvas = document.createElement('canvas');
+            tempCanvas.width = size;
+            tempCanvas.height = size;
+            const tempCtx = tempCanvas.getContext('2d');
+            tempCtx.drawImage(canvas, 0, 0, size, size);
+            
+            const link = document.createElement('a');
+            link.download = `icon-${size}x${size}.png`;
+            link.href = tempCanvas.toDataURL();
+            link.click();
+        }
+        
+        // Generate download buttons
+        const sizes = [72, 96, 128, 144, 152, 192, 384, 512];
+        const buttonContainer = document.getElementById('downloadButtons');
+        
+        sizes.forEach(size => {
+            const btn = document.createElement('button');
+            btn.className = 'btn';
+            btn.textContent = `${size}x${size}`;
+            btn.onclick = () => downloadIcon(size);
+            buttonContainer.appendChild(btn);
+        });
+        
+        // Auto-download all sizes button
+        const downloadAllBtn = document.createElement('button');
+        downloadAllBtn.className = 'btn';
+        downloadAllBtn.style.background = '#059669';
+        downloadAllBtn.textContent = 'Download All Sizes';
+        downloadAllBtn.onclick = () => {
+            sizes.forEach((size, index) => {
+                setTimeout(() => downloadIcon(size), index * 500);
+            });
+        };
+        buttonContainer.appendChild(downloadAllBtn);
+    </script>
+</body>
+</html>

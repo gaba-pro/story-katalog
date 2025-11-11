@@ -1,0 +1,144 @@
+{
+  "name": "Story Catalog - Digital Storytelling Platform",
+  "short_name": "Story Catalog",
+  "description": "A progressive web application for discovering, creating, and sharing digital stories with location-based features.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#2563eb",
+  "background_color": "#ffffff",
+  "categories": ["social", "lifestyle", "photography"],
+  "lang": "id-ID",
+  "icons": [
+    {
+      "src": "/images/icon-72x72.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/icon-96x96.png", 
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/icon-128x128.png",
+      "sizes": "128x128", 
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/icon-144x144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/icon-152x152.png",
+      "sizes": "152x152",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/images/icon-384x384.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/images/screenshot-mobile-home.png",
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Home page showcasing story catalog and navigation"
+    },
+    {
+      "src": "/images/screenshot-mobile-stories.png", 
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Stories page with interactive map and story markers"
+    },
+    {
+      "src": "/images/screenshot-desktop-home.png",
+      "sizes": "1920x1080", 
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Desktop view of the story catalog homepage"
+    },
+    {
+      "src": "/images/screenshot-desktop-map.png",
+      "sizes": "1920x1080",
+      "type": "image/png", 
+      "form_factor": "wide",
+      "label": "Desktop map view showing story locations and details"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "View Stories",
+      "short_name": "Stories",
+      "description": "Browse all stories on the interactive map",
+      "url": "/stories",
+      "icons": [
+        {
+          "src": "/images/shortcut-stories.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Add New Story", 
+      "short_name": "Add Story",
+      "description": "Create and share a new story with photo and location",
+      "url": "/add-story",
+      "icons": [
+        {
+          "src": "/images/shortcut-add.png",
+          "sizes": "192x192", 
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "My Favorites",
+      "short_name": "Favorites", 
+      "description": "View your saved favorite stories",
+      "url": "/favorites",
+      "icons": [
+        {
+          "src": "/images/shortcut-favorites.png",
+          "sizes": "192x192",
+          "type": "image/png" 
+        }
+      ]
+    }
+  ],
+  "prefer_related_applications": false,
+  "edge_side_panel": {
+    "preferred_width": 400
+  },
+  "protocol_handlers": [
+    {
+      "protocol": "web+story",
+      "url": "/stories?id=%s"
+    }
+  ]
+}
